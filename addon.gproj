@@ -1,0 +1,24 @@
+GameProject {
+ ID "FrontlinersChernarusSurvival"
+ GUID "ECC61978EDCC2B5A"
+ TITLE "Frontliners Chernarus Survival"
+ Dependencies {
+  "58D0FB3206B6F859" "ArmaReforger"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig SERVER {
+  }
+ }
+}

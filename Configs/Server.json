@@ -1,0 +1,508 @@
+{
+  "bindAddress": "216.173.113.253",
+  "bindPort": 2143,
+  "publicAddress": "216.173.113.253",
+  "publicPort": 2143,
+  "a2s": {
+    "address": "216.173.113.253",
+    "port": 3143
+  },
+  "game": {
+    "name": "FrontlinersRP",
+    "password": "",
+    "passwordAdmin": "j6rjFI6X",
+    "admins": [
+      "76561197988980619"
+    ],
+    "scenarioId": "{ECC61978EDCC2B5A}Missions/FrontlinersChernarusSurvival.conf",
+    "maxPlayers": 10,
+    "visible": true,
+    "crossPlatform": true,
+    "gameProperties": {
+      "serverMaxViewDistance": 1600,
+      "serverMinGrassDistance": 50,
+      "networkViewDistance": 1500,
+      "disableThirdPerson": false,
+      "fastValidation": true,
+      "battlEye": true,
+      "VONDisableUI": false,
+      "VONDisableDirectSpeechUI": false,
+      "VONCanTransmitCrossFaction": false,
+      "missionHeader": {
+        "m_eEditableGameFlags": 6,
+        "m_eDefaultGameFlags": 6,
+        "other": "values"
+      }
+    },
+    "modsRequiredByDefault": true,
+    "mods": [
+      {
+        "modId": "5F0D245931200FD1",
+        "name": "Railway Generator",
+        "version": ""
+      },
+      {
+  "modId": "ECC61978EDCC2B5A",
+  "name": "Frontliners Chernarus Survival",
+  "version": ""
+},
+      {
+        "modId": "5D84C738432BFE6A",
+        "name": "WolfsBuildingPack",
+        "version": ""
+      },
+      {
+        "modId": "5E8EB849F3CF691C",
+        "name": "ML_Eastern_European_Assets",
+        "version": ""
+      },
+      {
+        "modId": "5DE612963E4B005A",
+        "name": "Rail Enfusion Redux",
+        "version": ""
+      },
+      {
+        "modId": "61F0D506562D9BC9",
+        "name": "Outside Terrain Core",
+        "version": ""
+      },
+      {
+        "modId": "665D1AA55B5D8076",
+        "name": "Chernarus Minus",
+        "version": ""
+      },
+      {
+        "modId": "661AB3AC94DB61E7",
+        "name": "Modest Metabolism",
+        "version": ""
+      },
+      {
+        "modId": "669D29B6A22342D0",
+        "name": "ToH Zombie",
+        "version": ""
+      },
+      {
+        "modId": "631025A23776CF51",
+        "name": "Hazmat Suit",
+        "version": ""
+      },
+      {
+        "modId": "669D67EB93BF0F75",
+        "name": "ReforgedZ_Zombies",
+        "version": ""
+      },
+      {
+        "modId": "65E698A3DA4BD53C",
+        "name": "ReforgedZEconomy",
+        "version": ""
+      },
+      {
+        "modId": "662B0CC4E8193CED",
+        "name": "ReforgedZ Fortify",
+        "version": ""
+      },
+      {
+        "modId": "669307708C111B59",
+        "name": "ReforgedZAdminMenu",
+        "version": ""
+      },
+      {
+        "modId": "651D0B869A894882",
+        "name": "ReforgedZAssets",
+        "version": ""
+      },
+      {
+        "modId": "651D0B0EA7801601",
+        "name": "ReforgedZVehicles",
+        "version": ""
+      },
+      {
+        "modId": "66AEC87292056116",
+        "name": "ReforgedZ Gear",
+        "version": ""
+      },
+      {
+        "modId": "6649094D8C494079",
+        "name": "ReforgedZMapAssets",
+        "version": ""
+      },
+      {
+        "modId": "5D0551624969C92E",
+        "name": "Zeliks Character",
+        "version": ""
+      },
+      {
+        "modId": "64C912EF952E1075",
+        "name": "ToH ReCharacters Core",
+        "version": ""
+      },
+      {
+        "modId": "65FB50F7FA33DECA",
+        "name": "ToH ReCharacters African",
+        "version": ""
+      },
+      {
+        "modId": "65FB5184A09FE8A1",
+        "name": "ToH ReCharacters Asian",
+        "version": ""
+      },
+      {
+        "modId": "65FB5234B4A8E20B",
+        "name": "ToH ReCharacters Livonian",
+        "version": ""
+      },
+      {
+        "modId": "65FB4A6CFFC4079C",
+        "name": "ToH ReCharacters European",
+        "version": ""
+      },
+      {
+        "modId": "65FB51CDA61F1071",
+        "name": "ToH ReCharacters Greek",
+        "version": ""
+      },
+      {
+        "modId": "64B73652C12170E6",
+        "name": "ToH ReCharacters Woman",
+        "version": ""
+      },
+      {
+        "modId": "65FB52DAABB24B05",
+        "name": "ToH ReCharacters Tanoan",
+        "version": ""
+      },
+      {
+        "modId": "65FB5265B4F72F4B",
+        "name": "ToH ReCharacters Russian",
+        "version": ""
+      },
+      {
+        "modId": "645F08FA9E7CDEDE",
+        "name": "Attachment Framework",
+        "version": ""
+      },
+      {
+        "modId": "64722DADC53CB75E",
+        "name": "NV-System",
+        "version": ""
+      },
+      {
+        "modId": "656A32E118FA8B92",
+        "name": "KF",
+        "version": ""
+      },
+      {
+        "modId": "6595113A3678CF5D",
+        "name": "Melee Combat Extended",
+        "version": ""
+      },
+      {
+        "modId": "61A6B4C21F6FCF22",
+        "name": "Modest AI Radio",
+        "version": ""
+      },
+      {
+        "modId": "65765B30C8850BDE",
+        "name": "Fiercests Core",
+        "version": ""
+      },
+      {
+        "modId": "657D4A2BC729ADD0",
+        "name": "Fiercests Autorun",
+        "version": ""
+      },
+      {
+        "modId": "65AD7D0D9941A380",
+        "name": "ACE Core Dev",
+        "version": ""
+      },
+      {
+        "modId": "65AD7C249E4ECDFB",
+        "name": "ACE Captives Dev",
+        "version": ""
+      },
+      {
+        "modId": "65AD7D4099944EBD",
+        "name": "ACE Magazine Repack Dev",
+        "version": ""
+      },
+      {
+        "modId": "65AD7C379CBD394D",
+        "name": "ACE Carrying Dev",
+        "version": ""
+      },
+      {
+        "modId": "670ACD4C81227911",
+        "name": "ReforgedZ Chernarus",
+        "version": ""
+      },
+      {
+        "modId": "6182C2DB03ADC2B4",
+        "name": "Race Track Assets",
+        "version": ""
+      },
+      {
+        "modId": "66CF1326E3A8BACA",
+        "name": "ReforgedZ Nattii Aether",
+        "version": ""
+      },
+      {
+        "modId": "61617553D972B165",
+        "name": "Palm Trees",
+        "version": ""
+      },
+      {
+        "modId": "5AB301290317994A",
+        "name": "Bacon Suppressors",
+        "version": ""
+      },
+      {
+        "modId": "5994AD5A9F33BE57",
+        "name": "Game Master FX",
+        "version": ""
+      },
+      {
+        "modId": "6632F94B46173164",
+        "name": "Rayzi Utils",
+        "version": ""
+      },
+      {
+        "modId": "628F720BC527C143",
+        "name": "Rayzis Optics",
+        "version": ""
+      },
+      {
+        "modId": "5D8334C6E270834E",
+        "name": "Arma 2 M14 DMR",
+        "version": ""
+      },
+      {
+        "modId": "610B4484DBB3FB88",
+        "name": "Diving Mod",
+        "version": ""
+      },
+      {
+        "modId": "5965550F24A0C152",
+        "name": "Where Am I",
+        "version": ""
+      },
+      {
+        "modId": "5D7D22C2C587DE66",
+        "name": "SVT-40",
+        "version": ""
+      },
+      {
+        "modId": "5DD8F24D80F52F34",
+        "name": "mp7",
+        "version": ""
+      },
+      {
+        "modId": "616478A18DC7DCB6",
+        "name": "FN SCAR -HEAVY and LIGHT-",
+        "version": ""
+      },
+      {
+        "modId": "668EEEA26A170622",
+        "name": "ASH12",
+        "version": ""
+      },
+      {
+        "modId": "6614B4EBC1A63458",
+        "name": "ARMA-RY CORE",
+        "version": ""
+      },
+      {
+        "modId": "6614B9D9C6D7D565",
+        "name": "ARMA-RY G3 BATTLE RIFLES",
+        "version": ""
+      },
+      {
+        "modId": "6614BC5EC4E1675B",
+        "name": "ARMA-RY CLAW MOUNT",
+        "version": ""
+      },
+      {
+        "modId": "665B1AF5996EB7AA",
+        "name": "ARMA-RY M1911A1 PISTOL",
+        "version": ""
+      },
+      {
+        "modId": "665B3E73D7215B29",
+        "name": "ARMA-RY DELTA 1911",
+        "version": ""
+      },
+      {
+        "modId": "66873087C05E787C",
+        "name": "ARMA-RY M3A1 GREASE GUN",
+        "version": ""
+      },
+      {
+        "modId": "62DED82740D3DDDB",
+        "name": "Custom Attachments Slots",
+        "version": ""
+      },
+      {
+        "modId": "5DAC39D2C3D4C8CD",
+        "name": "BetterInventory",
+        "version": ""
+      },
+      {
+        "modId": "62BCDB26C5195526",
+        "name": "Spectre M4",
+        "version": ""
+      },
+      {
+        "modId": "5EE60B5EEE0883F8",
+        "name": "MK 14 EBR",
+        "version": ""
+      },
+      {
+        "modId": "5F28D50BD30946DF",
+        "name": "VZ-58 Modern",
+        "version": ""
+      },
+      {
+        "modId": "62CAEB00E5A7304A",
+        "name": "SWORD_International_Mk 18",
+        "version": ""
+      },
+      {
+        "modId": "668F458EC133AE50",
+        "name": "ARMA-RY UZI",
+        "version": ""
+      },
+      {
+        "modId": "66C4D6C8EA530745",
+        "name": "ARMA-RY RETRO OPTICS",
+        "version": ""
+      },
+      {
+        "modId": "5ABD0CB57F7E9EB1",
+        "name": "RIS Laser Attachments",
+        "version": ""
+      },
+      {
+        "modId": "5CA8F34E77DD532C",
+        "name": "KOMRAD-12 Shotgun",
+        "version": ""
+      },
+      {
+        "modId": "5AD299F4421F1D6A",
+        "name": "Desert Eagle",
+        "version": ""
+      },
+      {
+        "modId": "5AC2954C784671B3",
+        "name": "Barrett M82",
+        "version": ""
+      },
+      {
+        "modId": "655558F2CA525EF3",
+        "name": "SKS Tapco",
+        "version": ""
+      },
+      {
+        "modId": "5AB890B71D748750",
+        "name": "M4 Block II and URG-I",
+        "version": ""
+      },
+      {
+        "modId": "5D6F4DF0C3C677BD",
+        "name": "MK47",
+        "version": ""
+      },
+      {
+        "modId": "669F08705B3563AA",
+        "name": "USASOC - Pistol Pack",
+        "version": ""
+      },
+      {
+        "modId": "66B91092BC6B1A35",
+        "name": "GRS Lucas-SW M&P SHIELD",
+        "version": ""
+      },
+      {
+        "modId": "66C47CE88A4B111E",
+        "name": "GRS Attachments Core",
+        "version": ""
+      },
+      {
+        "modId": "66789EF0D2A34ED9",
+        "name": "YobananaboY Weapon Pack",
+        "version": ""
+      },
+      {
+        "modId": "66C3612F18593704",
+        "name": "YoBananaboYs to US",
+        "version": ""
+      },
+      {
+        "modId": "5F0EEB23C9737AFB",
+        "name": "DP28",
+        "version": ""
+      },
+      {
+        "modId": "5D8D003BC5D829EC",
+        "name": "M2010 Enhanced Sniper Rifle",
+        "version": ""
+      },
+      {
+        "modId": "609418DCD487D71E",
+        "name": "Weapon Utils",
+        "version": ""
+      },
+      {
+        "modId": "608CF9E9CAC792B8",
+        "name": "Eotech Vudu",
+        "version": ""
+      },
+      {
+        "modId": "61C2ECC6C677A6DE",
+        "name": "Zastava_M76",
+        "version": ""
+      },
+      {
+        "modId": "61992E31C8DE4131",
+        "name": "Ruger1022",
+        "version": ""
+      },
+      {
+        "modId": "6088438E8ED8BB2A",
+        "name": "Winterize Terrain",
+        "version": ""
+      },
+      {
+        "modId": "6152E2EBAA392F36",
+        "name": "Winterize Tires",
+        "version": ""
+      },
+      {
+        "modId": "670AFCD188D67B6D",
+        "name": "ReforgedZ Chernarus NavMesh",
+        "version": ""
+      }
+    ]
+  },
+  "rcon": {
+    "address": "216.173.113.253",
+    "port": 4143,
+    "password": "4a2i8mv1",
+    "maxClients": 5,
+    "permission": "admin",
+    "blacklist": [],
+    "whitelist": []
+  },
+  "operating": {
+    "slotReservationTimeout": 60,
+    "disableServerShutdown": false,
+    "playerSaveTime": 120,
+    "lobbyPlayerSynchronise": true,
+    "joinQueue": {
+      "maxSize": 0
+    },
+    "disableNavmeshStreaming": [
+      "Soldiers",
+      "BTRlike"
+    ]
+  }
+}

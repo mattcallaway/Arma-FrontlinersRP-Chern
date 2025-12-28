@@ -1,0 +1,13 @@
+{
+    "id": "ECC61978EDCC2B5A",
+    "name": "Frontliners Chernarus Survival",
+    "revision": {
+        "version": "1.0.0",
+        "gameVersion": "1.0.0",
+        "changelog": "",
+        "corrupted": false,
+        "dependencies": [],
+        "scenarios": [],
+        "env": 0
+    }
+}
